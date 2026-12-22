@@ -1,6 +1,0 @@
-{
-  "name": "Canada Cleaning",
-  "description": "Reliable residential and commercial cleaning services across Canadian communities. Sample website featuring services, sample reviews, FAQs, and an interactive demo quote form.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
